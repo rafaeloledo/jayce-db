@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jayce-db"
+version = "0.1.0"
+description = "Base SQLite minimalista de imagens por matchup de Jayce com visualização no terminal."
+requires-python = ">=3.10"
+
+[project.scripts]
+jayce = "jayce:main"
+
+[tool.setuptools]
+py-modules = ["jayce"]
